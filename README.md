@@ -55,7 +55,7 @@ Each solution aims to include:
 ## 🔗 Connect
 
 - LeetCode: [My LeetCode Profile](https://leetcode.com/u/bjKEKkMlaT/)
-- GitHub: [My github profile](kadamprathmesh499-tech)
+- GitHub: [My github profile](https://github.com/kadamprathmesh499-tech)
 
 ---
 
